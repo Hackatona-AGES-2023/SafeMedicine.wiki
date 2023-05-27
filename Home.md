@@ -25,3 +25,5 @@ A equipe propõe o desenvolvimento de uma aplicação web, onde um médico pode 
 A ferramenta foi pensada para ser usada pelo médico exclusivamente, onde somente ele seria ativo no processo de diagnóstico. A ideia é a 
 AI promover um "double check" para as ideias do médico e o ajudar no processo de brainstorm de ideias para que ele chegue em um veredito, garantindo que considerou todas as opções mais comuns de diagnóstico. Dado que a maioria dos erros médicos se da em doenças comuns, conforme mostram os dados do site Raciocinio Clínico, geredido pelos médicos Dr. Pedro Gordan, nefrologista e docente, Dr. Leandro Diehl, endocrinologista  e Dr. Fabrizio Prado, nefrologista, esta ferramenta impactaria em grande escala a população.
 ![image](https://github.com/Hackatona-AGES-2023/SafeMedicine/assets/112208427/2741b551-4708-493e-8b46-2c48935fc570)
+
+## URL: [Link da AWS]: http://18.216.133.123/
