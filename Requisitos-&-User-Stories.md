@@ -5,12 +5,15 @@
 Lista com os requisitos funcionais e não funcionais do projeto
 
 ### Requisitos Funcionais
-
-...
+- O Usuário deve ser capaz de enviar os sintomas de um paciente para a aplicação
+- O Usuário deve ser capaz de informar a aplicação do diagnóstico encontrado
+- O Sistema deve retornar um feedback do diagnóstico em relação aos sintomas recebidos
 
 ### Requisitos não funcionais
 
-...
+- A AI deve avaliar os sintomas recebidos
+- O sistema precisa informar possibilidades de diagnóstico sem tomada de decisão final
+- Apenas médicos podem usar o sistema
 
 
 ## Persona
