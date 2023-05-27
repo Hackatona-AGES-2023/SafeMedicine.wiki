@@ -13,8 +13,12 @@ Safe Medicine é um projeto desenvolvido pelo time de mesmo nome, equipe azul cu
 
 ## Nossa motivação
 
-...
+Todo ano, dos 19,4 milhões de pessoas tratadas em hospitais no Brasil, 1,3 milhão sofre pelo menos um efeito colateral causado por negligência ou imprudência durante o tratamento médico. Todo ano, dos 19,4 milhões de pessoas tratadas em hospitais no Brasil, 1,3 milhão sofre pelo menos um efeito colateral causado por negligência ou imprudência durante o tratamento médico. Estima-se 55 mil mortes por ano no país, o equivalente a seis por hora, por causa dos chamados erros médicos. Os dados são de um levantamento do Instituto de Estudos de Saúde Suplementar da Universidade Federal de Minas Gerais (Iess-UFMG), com base em registros de prontuários de 182 hospitais do país, de abril de 2017 a março de 2018. Como qualquer ser humano, médicos também são passíveis de erros, esses erros derivam de várias razões, incluindo a falta de conhecimento técnico, de experiência, ou até mesmo sobrecarga total. No entanto, o CFM define 3 tipos principais: imprudência, negligência e imperícia.
+
 
 ## Nossa proposta
 
-A equipe propõe o desenvolvimento de uma aplicação web ...
+A equipe propõe o desenvolvimento de uma aplicação web, onde um médico pode inserir sintomas anonimizados de um paciente, para checar se seu diagnostico esta de acordo com as causas mais comuns de tais ocorrências. A partir da inserção dos sintomas e quando informado o primeiro diagnóstico do médico, a IA analisa se a a conclusão que o médico chegou está entre as causas mais comuns desses sintomas e sugere outras possibilidades de diagnostico que causam sintomas parecidos. Para que assim o médico possa refletir sobre se chegou a conclusão correta e evite algum erro por desatenção ou cansaço do médico.
+A ferramenta foi pensada para ser usada pelo médico exclusivamente, onde somente ele seria ativo no processo de diagnóstico. A ideia é a 
+AI promover um "double check" para as ideias do médico e o ajudar no processo de brainstorm de ideias para que ele chegue em um veredito, garantindo que considerou todas as opções mais comuns de diagnóstico. Dado que a maioria dos erros médicos se da em doenças comuns, conforme mostram os dados do site Raciocinio Clínico, geredido pelos médicos Dr. Pedro Gordan, nefrologista e docente, Dr. Leandro Diehl, endocrinologista  e Dr. Fabrizio Prado, nefrologista, esta ferramenta impactaria em grande escala a população.
+![image](https://github.com/Hackatona-AGES-2023/SafeMedicine/assets/112208427/2741b551-4708-493e-8b46-2c48935fc570)
